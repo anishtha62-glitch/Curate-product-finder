@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curate | Beauty That Fits You</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">CURATE<span>.</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#skincare">Skin Care</a>
+        <a href="#haircare">Hair Care</a>
+        <a href="#more-beauty">Beauty</a>
+    </nav>
+
+    <a href="#quizSection" class="nav-button">Find Your Match</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">BEAUTY, MADE PERSONAL</p>
+        <h1>Beauty that fits <em>you.</em></h1>
+        <p>Discover affordable beauty essentials selected around your needs, preferences and budget.</p>
+        <a href="#quizSection" class="primary-btn">Discover Your Match →</a>
+    </div>
+    <div class="hero-image">
+        <img src="https://placehold.co/750x650/E8EFE8/183D35?text=Your+Beauty+Journey" alt="Curate beauty collection">
+    </div>
+</section>
+
+<section class="categories">
+    <div class="section-heading">
+        <p class="tagline">EXPLORE YOUR WORLD</p>
+        <h2>Shop by Category</h2>
+    </div>
+
+    <div class="category-grid">
+        <button class="category" data-category="Skin Care">
+            <span>✧</span> Skin Care
+        </button>
+        <button class="category" data-category="Makeup">
+            <span>♡</span> Makeup
+        </button>
+        <button class="category" data-category="Hair Care">
+            <span>❋</span> Hair Care
+        </button>
+        <button class="category" data-category="Fragrance">
+            <span>✿</span> Fragrance
+        </button>
+        <button class="category" data-category="Body Care">
+            <span>❀</span> Body Care
+        </button>
+    </div>
+</section>
+
+<section class="collection-section" id="skincare">
+    <div class="collection-heading">
+        <p class="tagline">YOUR SKIN, YOUR ROUTINE</p>
+        <h2>Skin Care</h2>
+        <p>Everyday essentials for your skincare routine.</p>
+    </div>
+    <div class="product-grid" id="skincare-grid"></div>
+</section>
+
+<section class="collection-section hair-section" id="haircare">
+    <div class="collection-heading">
+        <p class="tagline">LOVE YOUR HAIR</p>
+        <h2>Hair Care</h2>
+        <p>Discover affordable essentials for your hair routine.</p>
+    </div>
+    <div class="product-grid" id="haircare-grid"></div>
+</section>
+
+<section class="collection-section" id="more-beauty">
+    <div class="collection-heading">
+        <p class="tagline">MORE TO EXPLORE</p>
+        <h2>Beauty Essentials</h2>
+        <p>Makeup, fragrance and body-care favourites.</p>
+    </div>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Makeup">Makeup</button>
+        <button class="filter-btn" data-filter="Fragrance">Fragrance</button>
+        <button class="filter-btn" data-filter="Body Care">Body Care</button>
+    </div>
+
+    <div class="product-grid" id="other-grid"></div>
+</section>
+
+<section class="quiz-section" id="quizSection">
+    <div class="quiz-container">
+        <p class="tagline">YOUR PERSONAL BEAUTY FINDER</p>
+        <h2>Let's find your perfect match.</h2>
+        <p>Tell us what you need, and we'll help you discover suitable products.</p>
+
+        <div class="quiz-fields">
+            <label for="skinType">Your skin type</label>
+            <select id="skinType">
+                <option value="All">All / Not sure</option>
+                <option value="Dry">Dry</option>
+                <option value="Oily">Oily</option>
+                <option value="Normal">Normal</option>
+            </select>
+
+            <label for="hairType">Your hair type</label>
+            <select id="hairType">
+                <option value="All">All / Not sure</option>
+                <option value="Dry">Dry</option>
+                <option value="Oily">Oily</option>
+                <option value="Normal">Normal</option>
+                <option value="Combination">Combination</option>
+            </select>
+
+            <label for="concern">What are you looking for?</label>
+            <select id="concern">
+                <option value="">Select your concern</option>
+                <option value="Hydration">Skin hydration</option>
+                <option value="Dryness">Dryness</option>
+                <option value="Oiliness">Oiliness</option>
+                <option value="Daily Care">Daily skincare</option>
+                <option value="Everyday Look">Everyday makeup / fragrance</option>
+                <option value="Hair Care">Hair care</option>
+            </select>
+
+            <label for="budget">Your budget</label>
+            <select id="budget">
+                <option value="199">Under ₹200</option>
+                <option value="299">Under ₹300</option>
+                <option value="399">Under ₹400</option>
+                <option value="500" selected>Under ₹500</option>
+            </select>
+
+            <button id="findMatches" class="primary-btn">Find My Recommendations →</button>
+        </div>
+
+        <div id="recommendationResults"></div>
+    </div>
+</section>
+
+<section class="about-section">
+    <p class="tagline">THE CURATE PROMISE</p>
+    <h2>Good beauty choices shouldn't cost a fortune.</h2>
+    <p>Curate helps you explore beauty products according to your preferences and budget.</p>
+</section>
+</main>
+
+<footer>
+    <a href="#home" class="logo">CURATE<span>.</span></a>
+    <p>Beauty that fits you. © 2026 Curate.</p>
+    <p>Prices and product availability may change at retailer websites.</p>
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
